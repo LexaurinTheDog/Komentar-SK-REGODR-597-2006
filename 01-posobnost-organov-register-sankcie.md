@@ -420,6 +420,6 @@ Pre konania začaté podľa zrušených predpisov platí prechodné pravidlo § 
 
 > Tento zákon nadobúda účinnosť 1. januára 2007.
 
-Paragraf 12 určuje účinnosť zákona na 1. januára 2007. K tomuto dňu nadobudla účinnosť nová úprava pôsobnosti ministerstva a kontrolného ústavu a zároveň zrušenie predpisov podľa § 11.
+Paragraf 12 určuje účinnosť zákona na 1. január 2007. K tomuto dňu nadobudla účinnosť nová úprava pôsobnosti ministerstva a kontrolného ústavu a zároveň zrušenie predpisov podľa § 11.
 
 Rovnaký dátum je rozhodujúci aj pre prechodné ustanovenia § 9 ods. 2 až 5, ktoré sa viažu na registrácie, osvedčenia, evidenciu a konania „do 1. januára 2007“. Komentované konsolidované znenie je účinné od 1. decembra 2008; neskoršie doplnenia zákona (napríklad úprava registra ovocných sadov a chmeľníc v § 4a a eurové sumy v § 5 a § 6) sa preto uplatňujú od účinnosti príslušných zmien, nie od 1. januára 2007.
